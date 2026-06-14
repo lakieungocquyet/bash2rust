@@ -1,0 +1,12 @@
+[package]
+name = "bash2rust"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "bash2rust"
+path = "src/main.rs"
+
+[dependencies]
+tree-sitter = "0.22"
+tree-sitter-bash = "0.21"
